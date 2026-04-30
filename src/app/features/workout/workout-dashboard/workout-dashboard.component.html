@@ -1,0 +1,140 @@
+<mat-sidenav-container class="dashboard-container">
+  <mat-sidenav mode="side" opened class="sidenav">
+    <mat-toolbar class="logo-toolbar">
+      <mat-icon class="logo-icon">fitness_center</mat-icon>
+      <span class="toolbar-title font-display">TRACKER</span>
+    </mat-toolbar>
+    <mat-nav-list class="nav-menu">
+      <a mat-list-item href="#" class="active">
+        <mat-icon matListItemIcon>dashboard</mat-icon>
+        <span matListItemTitle>Dashboard</span>
+      </a>
+      <a mat-list-item href="#">
+        <mat-icon matListItemIcon>list_alt</mat-icon>
+        <span matListItemTitle>Workout Log</span>
+      </a>
+      <a mat-list-item href="#">
+        <mat-icon matListItemIcon>bar_chart</mat-icon>
+        <span matListItemTitle>Statistics</span>
+      </a>
+      <a mat-list-item href="#">
+        <mat-icon matListItemIcon>settings</mat-icon>
+        <span matListItemTitle>Settings</span>
+      </a>
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <mat-sidenav-content class="main-content">
+    <mat-toolbar>
+      <button mat-icon-button class="mobile-menu-btn">
+        <mat-icon>menu</mat-icon>
+      </button>
+      <span class="spacer"></span>
+      <button mat-icon-button class="text-secondary">
+        <mat-icon>notifications</mat-icon>
+      </button>
+      <button mat-icon-button class="text-secondary">
+        <mat-icon>account_circle</mat-icon>
+      </button>
+    </mat-toolbar>
+
+    <div class="content-area">
+      <div class="header-section">
+        <div>
+          <h1 class="font-display">Overview</h1>
+          <p class="font-body">Welcome back! Here's your workout summary.</p>
+        </div>
+        <button mat-raised-button class="btn-primary">
+          <mat-icon>add</mat-icon> Log Workout
+        </button>
+      </div>
+
+      <div class="stats-grid">
+        <mat-card class="stat-card">
+          <mat-card-header>
+            <mat-card-subtitle>This Month</mat-card-subtitle>
+            <mat-card-title>12</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>Workouts</mat-card-content>
+        </mat-card>
+        <mat-card class="stat-card">
+          <mat-card-header>
+            <mat-card-subtitle>Kilograms</mat-card-subtitle>
+            <mat-card-title>8.5k</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>Total Volume</mat-card-content>
+        </mat-card>
+        <mat-card class="stat-card">
+          <mat-card-header>
+            <mat-card-subtitle>Last 30 Days</mat-card-subtitle>
+            <mat-card-title>3</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>Personal Bests</mat-card-content>
+        </mat-card>
+        <mat-card class="stat-card">
+          <mat-card-header>
+            <mat-card-subtitle>Days in a Row</mat-card-subtitle>
+            <mat-card-title>4</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>Active Streak</mat-card-content>
+        </mat-card>
+      </div>
+
+      <div class="main-grid">
+        <div class="recent-activity">
+          <h2 class="font-display">Recent Activity</h2>
+          <mat-card class="activity-card">
+            <mat-card-header>
+              <mat-card-title>Upper Body Power</mat-card-title>
+              <mat-card-subtitle>Today, 08:30 AM</mat-card-subtitle>
+            </mat-card-header>
+            <mat-card-content>
+              <p><mat-icon>timer</mat-icon> 45 min &nbsp;&nbsp; <mat-icon>fitness_center</mat-icon> 4,200 kg</p>
+            </mat-card-content>
+            <mat-card-actions>
+              <button mat-button class="btn-ghost">View Details</button>
+            </mat-card-actions>
+          </mat-card>
+
+          <mat-card class="activity-card">
+            <mat-card-header>
+              <mat-card-title>Leg Day</mat-card-title>
+              <mat-card-subtitle>Yesterday, 17:15 PM</mat-card-subtitle>
+            </mat-card-header>
+            <mat-card-content>
+              <p><mat-icon>timer</mat-icon> 60 min &nbsp;&nbsp; <mat-icon>fitness_center</mat-icon> 5,800 kg</p>
+            </mat-card-content>
+            <mat-card-actions>
+              <button mat-button class="btn-ghost">View Details</button>
+            </mat-card-actions>
+          </mat-card>
+        </div>
+
+        <div class="quick-add">
+          <h2 class="font-display">Quick Add</h2>
+          <mat-card class="quick-add-card">
+            <mat-card-content>
+              <form class="quick-add-form">
+                <mat-form-field appearance="outline">
+                  <mat-label>Exercise</mat-label>
+                  <input matInput placeholder="e.g. Bench Press">
+                </mat-form-field>
+                <div class="form-row">
+                  <mat-form-field appearance="outline">
+                    <mat-label>Sets</mat-label>
+                    <input matInput type="number" placeholder="0">
+                  </mat-form-field>
+                  <mat-form-field appearance="outline">
+                    <mat-label>Reps</mat-label>
+                    <input matInput type="number" placeholder="0">
+                  </mat-form-field>
+                </div>
+                <button mat-raised-button class="btn-primary full-width">Add Set</button>
+              </form>
+            </mat-card-content>
+          </mat-card>
+        </div>
+      </div>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

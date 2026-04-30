@@ -1,0 +1,1 @@
+Don't run any terminal command unless I explicitly ask you to. 
